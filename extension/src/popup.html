@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Teams AI Voice Listener</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 15px;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    button {
+      width: 100%;
+      padding: 8px;
+      margin: 5px 0;
+      background: #0078d4;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:disabled {
+      background: #ccc;
+    }
+    .status {
+      margin-top: 10px;
+      padding: 8px;
+      border-radius: 4px;
+      text-align: center;
+    }
+    .listening {
+      background: #e6f3ff;
+      color: #0078d4;
+    }
+    .not-listening {
+      background: #fff4e5;
+      color: #854200;
+    }
+  </style>
+</head>
+<body>
+  <button id="toggleListening">Start Listening</button>
+  <div id="status" class="status not-listening">Not listening</div>
+  <script src="popup.js"></script>
+</body>
+</html>
